@@ -1,0 +1,33 @@
+{
+  "_aide": "Réglages par défaut. Les options de la ligne de commande les remplacent. null = valeur par défaut de l'outil.",
+
+  "lead": "claude",
+  "workdir": "workspace",
+  "max_rounds": 8,
+  "mode": "safe",
+  "pause": false,
+
+  "_aide_modeles": "Teste avec : python pingpong.py --check. gpt_model doit être un modèle accessible avec ton compte ChatGPT dans Codex.",
+  "claude_model": null,
+  "gpt_model": "gpt-5.6-luna",
+  "gpt_effort": "high",
+
+  "_aide_consignes": "Texte ajouté au premier message du chef / de l'exécutant (style de code, langue, contraintes...).",
+  "lead_instructions": "",
+  "worker_instructions": "",
+
+  "_aide_permissions": "En mode safe, Claude ne lance pas de commandes shell sauf celles listées ici, ex : [\"Bash(python -m pytest*)\", \"Bash(pytest*)\"].",
+  "claude_allowed_tools": [
+    "Bash(python -m pytest*)", "Bash(pytest*)", "Bash(python -m unittest*)",
+    "Bash(python test_*)", "Bash(python -B test_*)",
+    "PowerShell(python -m pytest*)", "PowerShell(pytest*)", "PowerShell(python -m unittest*)",
+    "PowerShell(python test_*)", "PowerShell(python -B test_*)"
+  ],
+  "claude_permission": null,
+  "codex_sandbox": null,
+
+  "timeout": 3600,
+  "retries": 2,
+  "use_api_keys": false,
+  "bell": true
+}
