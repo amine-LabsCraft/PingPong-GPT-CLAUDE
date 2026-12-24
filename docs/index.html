@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ping-pong Claude et ChatGPT</title>
+<meta name="description" content="Claude et ChatGPT travaillent ensemble sur ton projet : l'un écrit les prompts et vérifie, l'autre exécute.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B4E8C'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23FFB52E'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="court">
+  <div class="wrap">
+    <nav class="top">
+      <span>Ping-pong</span>
+      <a href="https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE">Code sur GitHub</a>
+    </nav>
+
+    <h1>Claude et ChatGPT se renvoient la balle jusqu'à ce que le travail soit fini</h1>
+
+    <section class="match" aria-label="Démonstration animée">
+      <div class="players">
+        <p class="player"><strong>Claude</strong><span id="role-claude">chef</span></p>
+        <p class="score" aria-label="Tour en cours">
+          <span class="card" id="score-now">0</span>
+          <span class="card" id="score-max">8</span>
+          <span class="score-label">tour</span>
+          <span class="score-label">maximum</span>
+        </p>
+        <p class="player right"><strong>ChatGPT</strong><span id="role-gpt">exécutant</span></p>
+      </div>
+
+      <svg class="rally" viewBox="0 70 1000 185" aria-hidden="true">
+        <rect x="100" y="232" width="800" height="16" fill="#0F2F58"/>
+        <rect x="100" y="232" width="800" height="5" fill="#fff"/>
+        <path d="M500 184V232M494 184h12" stroke="#fff" stroke-width="5"/>
+        <g id="pad-claude">
+          <rect x="55" y="176" width="14" height="42" rx="4" fill="#E0A768"/>
+          <ellipse cx="62" cy="150" rx="27" ry="34" fill="#D8343F" stroke="#fff" stroke-width="3"/>
+        </g>
+        <g id="pad-gpt">
+          <rect x="931" y="176" width="14" height="42" rx="4" fill="#E0A768"/>
+          <ellipse cx="938" cy="150" rx="27" ry="34" fill="#17181C" stroke="#fff" stroke-width="3"/>
+        </g>
+        <circle id="ball" cx="130" cy="150" r="11" fill="#FFB52E"/>
+      </svg>
+
+      <div class="speech" aria-live="polite">
+        <div id="say-claude"><b></b><p></p></div>
+        <div id="say-gpt" class="right"><b></b><p></p></div>
+      </div>
+
+      <div class="actions">
+        <button id="play" type="button">Lancer l'échange</button>
+        <p>Partie d'exemple : créer un gestionnaire de dépenses en Python.</p>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="prepare">
+    <h2>Prépare ta partie</h2>
+    <form id="form">
+      <label class="wide" for="task">Ce que tu veux faire réaliser
+        <textarea id="task" rows="2">Crée une API FastAPI de todo-list avec tests pytest</textarea>
+      </label>
+
+      <fieldset>
+        <legend>Qui est le chef ?</legend>
+        <div class="choice">
+          <label><input type="radio" name="lead" value="claude" checked><span>Claude</span></label>
+          <label><input type="radio" name="lead" value="gpt"><span>ChatGPT</span></label>
+        </div>
+        <small>Le chef écrit les prompts et vérifie. L'autre fait le travail.</small>
+      </fieldset>
+
+      <div class="field">
+        <label for="rounds">Tours maximum : <output id="rounds-out" for="rounds">8</output></label>
+        <input id="rounds" type="range" min="1" max="20" value="8">
+        <small>La partie s'arrête avant si le chef dit DONE.</small>
+      </div>
+
+      <label class="check" for="pause">
+        <input id="pause" type="checkbox">
+        <span>Me demander avant chaque échange</span>
+      </label>
+    </form>
+
+    <div class="command">
+      <pre tabindex="0" aria-label="Commande à lancer"><code id="cmd"></code></pre>
+      <button id="copy" type="button">Copier la commande</button>
+    </div>
+  </section>
+
+  <section class="install">
+    <h2>Première installation</h2>
+    <p>Il te faut Python 3.10 ou plus, et les deux outils officiels connectés à tes comptes. Aucune clé API.</p>
+    <ol>
+      <li>Récupère le projet.
+        <pre tabindex="0"><code>git clone https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE</code></pre></li>
+      <li>Installe Claude Code et Codex, puis connecte-toi avec <code>claude</code> et <code>codex login</code>.
+        <pre tabindex="0"><code>npm install -g @anthropic-ai/claude-code @openai/codex</code></pre></li>
+      <li>Depuis le dossier du projet, vérifie que les deux répondent.
+        <pre tabindex="0"><code>python pingpong.py --check</code></pre></li>
+    </ol>
+    <p>Sous Windows, tu peux aussi double-cliquer sur <code>lancer.bat</code> : il te pose les questions une par une.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

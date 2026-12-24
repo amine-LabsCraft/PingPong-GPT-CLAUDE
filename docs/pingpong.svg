@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-labelledby="t d">
+<title id="t">La boucle ping-pong entre Claude et ChatGPT</title>
+<desc id="d">Claude écrit le prompt, ChatGPT fait le travail et rend son rapport, Claude vérifie puis relance, jusqu'à DONE.</desc>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#fff}
+.n{font-size:30px;font-weight:700}.c{font-size:25px;opacity:0}
+.ball,.bx,.pl,.pr,.c{animation-duration:12s;animation-iteration-count:infinite}
+.bx{animation-name:x;animation-timing-function:linear}.ball{animation-name:y}
+.pl{animation-name:l;transform-origin:62px 200px}.pr{animation-name:r;transform-origin:938px 200px}
+.c1{animation-name:c1}.c2{animation-name:c2}.c3{animation-name:c3}.c4{animation-name:c4}
+@keyframes x{0%,17%{transform:translateX(0)}25%,46%{transform:translateX(740px)}54%,100%{transform:translateX(0)}}
+@keyframes y{0.00%{transform:translateY(0px);animation-timing-function:ease-in}2.83%{transform:translateY(72px);animation-timing-function:ease-out}5.67%{transform:translateY(0px);animation-timing-function:ease-in}8.50%{transform:translateY(72px);animation-timing-function:ease-out}11.33%{transform:translateY(0px);animation-timing-function:ease-in}14.17%{transform:translateY(72px);animation-timing-function:ease-out}17.00%{transform:translateY(0px);animation-timing-function:ease-out}19.40%{transform:translateY(-58px);animation-timing-function:ease-in}22.92%{transform:translateY(72px);animation-timing-function:ease-out}25.00%{transform:translateY(0px);animation-timing-function:ease-in}27.62%{transform:translateY(72px);animation-timing-function:ease-out}30.25%{transform:translateY(0px);animation-timing-function:ease-in}32.88%{transform:translateY(72px);animation-timing-function:ease-out}35.50%{transform:translateY(0px);animation-timing-function:ease-in}38.12%{transform:translateY(72px);animation-timing-function:ease-out}40.75%{transform:translateY(0px);animation-timing-function:ease-in}43.38%{transform:translateY(72px);animation-timing-function:ease-out}46.00%{transform:translateY(0px);animation-timing-function:ease-out}48.40%{transform:translateY(-58px);animation-timing-function:ease-in}51.92%{transform:translateY(72px);animation-timing-function:ease-out}54.00%{transform:translateY(0px);animation-timing-function:ease-in}57.29%{transform:translateY(72px);animation-timing-function:ease-out}60.57%{transform:translateY(0px);animation-timing-function:ease-in}63.86%{transform:translateY(72px);animation-timing-function:ease-out}67.14%{transform:translateY(0px);animation-timing-function:ease-in}70.43%{transform:translateY(72px);animation-timing-function:ease-out}73.71%{transform:translateY(0px);animation-timing-function:ease-in}77.00%{transform:translateY(72px);animation-timing-function:ease-out}80.29%{transform:translateY(0px);animation-timing-function:ease-in}83.57%{transform:translateY(72px);animation-timing-function:ease-out}86.86%{transform:translateY(0px);animation-timing-function:ease-in}90.14%{transform:translateY(72px);animation-timing-function:ease-out}93.43%{transform:translateY(0px);animation-timing-function:ease-in}96.71%{transform:translateY(72px);animation-timing-function:ease-out}100.00%{transform:translateY(0px);animation-timing-function:linear}}
+@keyframes l{0%,14%{transform:rotate(0)}15.8%{transform:rotate(-16deg)}17.5%{transform:rotate(14deg)}21%,100%{transform:rotate(0)}}
+@keyframes r{0%,43%{transform:rotate(0)}44.8%{transform:rotate(16deg)}46.5%{transform:rotate(-14deg)}50%,100%{transform:rotate(0)}}
+@keyframes c1{0%,24%{opacity:1}25%,100%{opacity:0}}@keyframes c2{0%,25%{opacity:0}26%,44%{opacity:1}45%,100%{opacity:0}}@keyframes c3{0%,45%{opacity:0}46%,60%{opacity:1}61%,100%{opacity:0}}@keyframes c4{0%,55%{opacity:0}56%,98%{opacity:1}99%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ball,.bx,.pl,.pr,.c{animation:none}.c1,.c2{opacity:1}}
+</style>
+<rect width="1000" height="350" rx="10" fill="#1B4E8C"/>
+<text class="n" x="40" y="58">Claude</text><text class="n" x="960" y="58" text-anchor="end">ChatGPT</text>
+<rect x="100" y="232" width="800" height="16" fill="#0F2F58"/><rect x="100" y="232" width="800" height="5" fill="#fff"/>
+<path d="M500 184V232M494 184h12" stroke="#fff" stroke-width="5"/>
+<g class="pl"><rect x="55" y="176" width="14" height="42" rx="4" fill="#E0A768"/><ellipse cx="62" cy="150" rx="27" ry="34" fill="#D8343F" stroke="#fff" stroke-width="3"/></g>
+<g class="pr"><rect x="931" y="176" width="14" height="42" rx="4" fill="#E0A768"/><ellipse cx="938" cy="150" rx="27" ry="34" fill="#17181C" stroke="#fff" stroke-width="3"/></g>
+<g class="bx"><g class="ball"><circle cx="130" cy="150" r="11" fill="#FFB52E"/></g></g>
+<text class="c c1" x="40" y="304">Claude écrit le prompt</text>
+<text class="c c2" x="960" y="304" text-anchor="end">ChatGPT fait le travail</text>
+<text class="c c3" x="960" y="304" text-anchor="end">« J'ai terminé », avec son rapport</text>
+<text class="c c4" x="40" y="304">Claude vérifie, puis relance</text>
+</svg>

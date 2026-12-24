@@ -1,0 +1,107 @@
+:root {
+  --table: #1B4E8C;
+  --table-dark: #0F2F58;
+  --line: #FFFFFF;
+  --ball: #FFB52E;
+  --paper: #F5F8FC;
+  --ink: #10233F;
+  --ink-soft: #4A5D78;
+  --display: "Bahnschrift", "DIN Alternate", "Franklin Gothic Medium", "Arial Narrow", sans-serif;
+  --body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.55 var(--body); }
+.wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+h1, h2, p, ol { margin: 0; }
+h1, h2, .card, .player strong { font-family: var(--display); font-stretch: 85%; }
+:focus-visible { outline: 3px solid var(--ball); outline-offset: 3px; }
+main :focus-visible { outline-color: var(--table); }
+
+/* La table */
+.court { background: var(--table); color: #fff; border-bottom: 8px solid var(--line); box-shadow: 0 8px 0 var(--table-dark); }
+.top { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.top span { font-weight: 600; }
+.top a { color: #fff; text-underline-offset: .25em; }
+h1 { max-width: 21ch; margin-top: 1.5rem; font-size: clamp(2rem, 5.2vw, 3.6rem); line-height: 1.04; font-weight: 700; text-wrap: balance; }
+
+.match { padding-block: 2.5rem 2rem; }
+.players { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 1rem; }
+.player { display: grid; line-height: 1.25; }
+.player strong { font-size: clamp(1.3rem, 3vw, 1.9rem); }
+.right { text-align: right; }
+
+/* Le compteur à feuillets posé au bord de la table */
+.score { display: grid; grid-template-columns: auto auto; gap: .3rem .5rem; text-align: center; }
+.card {
+  min-width: 1.9em; padding: .12em .2em; background: #fff; color: var(--ink);
+  border-top: 6px solid var(--table-dark); border-radius: 3px;
+  font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.15; font-weight: 700; font-variant-numeric: tabular-nums;
+  transform-origin: top;
+}
+.card.flip { animation: flip .35s ease-out; }
+@keyframes flip { from { transform: perspective(300px) rotateX(-85deg); } }
+.score-label { font-size: .875rem; }
+
+.rally { display: block; width: 100%; height: auto; margin-top: .5rem; overflow: visible; }
+
+.speech { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; min-height: 8rem; margin-top: 1rem; }
+.speech > div { max-width: 26rem; opacity: .78; transition: opacity .25s; }
+.speech > .right { justify-self: end; }
+.speech > .active { opacity: 1; }
+.speech .done { color: var(--ball); }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+button {
+  min-height: 2.75rem; padding: .55rem 1.2rem; border: 0; border-radius: 6px; cursor: pointer;
+  font: 600 1rem var(--body); background: var(--ball); color: var(--ink);
+}
+button:hover { background: #FFC75F; }
+
+/* Préparer la partie */
+main { padding-block: 4rem 5rem; }
+h2 { font-size: 1.9rem; line-height: 1.15; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 3rem; margin-top: 1.5rem; }
+.wide { grid-column: 1 / -1; }
+.wide, legend, .field label { font-weight: 600; }
+textarea {
+  display: block; width: 100%; margin-top: .4rem; padding: .75rem .9rem; resize: vertical;
+  font: 400 1.0625rem/1.5 var(--body); color: var(--ink); background: #fff; border: 2px solid #8295AF; border-radius: 6px;
+}
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend { padding: 0; }
+small { display: block; margin-top: .5rem; font-size: .9375rem; color: var(--ink-soft); }
+.choice { display: flex; margin-top: .5rem; }
+.choice label { flex: 1; position: relative; cursor: pointer; }
+.choice input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
+.choice span { display: block; padding: .6rem; text-align: center; font-weight: 600; background: #fff; border: 2px solid #8295AF; }
+.choice label:first-child span { border-radius: 6px 0 0 6px; border-right-width: 1px; }
+.choice label:last-child span { border-radius: 0 6px 6px 0; border-left-width: 1px; }
+.choice input:checked + span { background: var(--table); border-color: var(--table); color: #fff; }
+.choice input:focus-visible + span { outline: 3px solid var(--table); outline-offset: 3px; }
+input[type="range"] { display: block; width: 100%; height: 2.75rem; margin: .5rem 0 0; accent-color: var(--table); }
+.check { display: flex; align-items: center; gap: .7rem; min-height: 2.75rem; cursor: pointer; }
+.check input { width: 1.3rem; height: 1.3rem; accent-color: var(--table); }
+
+pre { margin: 0; overflow-x: auto; font: 1rem/1.5 "Cascadia Mono", Consolas, ui-monospace, monospace; }
+.command { display: flex; align-items: center; gap: 1rem; margin-top: 2rem; padding: 1rem 1rem 1rem 1.25rem; background: var(--table-dark); color: #fff; border-radius: 6px; }
+.command pre { flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.command button { flex: none; }
+.command :focus-visible { outline-color: var(--ball); }
+
+.install { margin-top: 4.5rem; max-width: 46rem; }
+.install > p { margin-top: 1rem; }
+.install ol { margin-top: 1.5rem; padding-left: 1.4rem; }
+.install li + li { margin-top: 1.25rem; }
+.install li pre { margin-top: .5rem; padding: .7rem .9rem; background: #E3EBF5; border-radius: 4px; }
+
+@media (max-width: 640px) {
+  form { grid-template-columns: 1fr; }
+  .command { flex-direction: column; align-items: stretch; }
+  .speech { gap: 1rem; min-height: 11.5rem; font-size: 1rem; line-height: 1.4; }
+  .match { padding-top: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.flip { animation: none; }
+  .speech > div { transition: none; }
+}
