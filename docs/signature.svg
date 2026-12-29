@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" role="img" aria-labelledby="t">
+<title id="t">Amine Ait Ali</title>
+<style>
+text{font:700 110px "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}
+.x,.y,.d{animation-duration:9s;animation-iteration-count:infinite}
+.x{animation-name:x;animation-timing-function:linear}.y{animation-name:y}
+.d1{animation-name:d1}.d2{animation-name:d2}
+@keyframes x{0%{transform:translateX(-848.0px)}7%{transform:translateX(-477.4px)}14%{transform:translateX(-212.29999999999995px)}21%,93%{transform:translateX(0)}100%{transform:translateX(192.0px)}}
+@keyframes y{0%{transform:translateY(-59.4px);animation-timing-function:ease-in}7%{transform:translateY(0.0px);animation-timing-function:ease-out}10.5%{transform:translateY(-59.4px);animation-timing-function:ease-in}14%{transform:translateY(0.0px);animation-timing-function:ease-out}17.5%{transform:translateY(-59.4px);animation-timing-function:ease-in}21%{transform:translateY(0.0px);animation-timing-function:linear}93%{transform:translateY(0.0px);animation-timing-function:ease-out}96%{transform:translateY(-59.4px);animation-timing-function:ease-in}100%{transform:translateY(144.6px);animation-timing-function:linear}}
+@keyframes d1{0%,6.9%{opacity:0}7%,97%{opacity:1}100%{opacity:0}}
+@keyframes d2{0%,13.9%{opacity:0}14%,97%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.x,.y,.d{animation:none}}
+</style>
+<rect width="1000" height="220" rx="10" fill="#1B4E8C"/>
+<rect x="100" y="180" width="800" height="14" fill="#0F2F58"/><rect x="100" y="180" width="800" height="5" fill="#fff"/>
+<text x="195.5" y="158">A</text><text x="284.6" y="158">m</text><text x="350.6" y="158">ı</text><text x="399.6" y="158">n</text><text x="462.8" y="158">e</text><text x="561.8" y="158">A</text><text x="615.7" y="158">ı</text><text x="652.5" y="158">t</text><text x="743.3" y="158">A</text><text x="797.2" y="158">l</text><text x="828.0" y="158">ı</text>
+<circle class="d d1" cx="350.6" cy="85.4" r="10" fill="#FFB52E"/><circle class="d d2" cx="615.7" cy="85.4" r="10" fill="#FFB52E"/>
+<g class="x"><g class="y"><circle cx="828.0" cy="85.4" r="10" fill="#FFB52E"/></g></g>
+</svg>

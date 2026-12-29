@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" role="img" aria-label="Portfolio">
+<rect x="196" y="49" width="60" height="22" rx="6" fill="#E0A768"/>
+<ellipse cx="110" cy="60" rx="100" ry="54" fill="#17181C" stroke="#8295AF" stroke-width="4"/>
+<text x="110" y="70" text-anchor="middle" font-family='"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif' font-size="32" font-weight="700" fill="#fff">Portfolio</text>
+</svg>

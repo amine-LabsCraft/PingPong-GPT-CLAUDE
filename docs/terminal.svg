@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 489" role="img" aria-labelledby="t">
+<title id="t">Une partie dans le terminal : Claude écrit le prompt, ChatGPT crée les fichiers et teste, Claude vérifie et termine</title>
+<style>
+text{font:21px "Cascadia Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace;white-space:pre}
+.a{animation-duration:18s;animation-iteration-count:infinite}
+.type{animation-name:type}.ball{animation-name:ball}
+@keyframes type{0%,2.78%{transform:translateX(0);animation-timing-function:steps(46)}15.0%,100%{transform:translateX(579.6px)}}
+@keyframes ball{0%,2.78%{transform:none;opacity:1;animation-timing-function:steps(46)}15.0%{transform:translateX(579.6px);opacity:1}17.22%{transform:translateX(579.6px);opacity:1}17.78%,99%{transform:translateX(579.6px);opacity:0}100%{transform:none;opacity:0}}
+.l0{animation-name:l0}@keyframes l0{0%,17.78%{opacity:0}18.38%,97%{opacity:1}100%{opacity:0}}.l1{animation-name:l1}@keyframes l1{0%,24.44%{opacity:0}25.04%,97%{opacity:1}100%{opacity:0}}.l2{animation-name:l2}@keyframes l2{0%,31.11%{opacity:0}31.71%,97%{opacity:1}100%{opacity:0}}.l3{animation-name:l3}@keyframes l3{0%,35.56%{opacity:0}36.16%,97%{opacity:1}100%{opacity:0}}.l4{animation-name:l4}@keyframes l4{0%,38.89%{opacity:0}39.49%,97%{opacity:1}100%{opacity:0}}.l5{animation-name:l5}@keyframes l5{0%,43.33%{opacity:0}43.93%,97%{opacity:1}100%{opacity:0}}.l6{animation-name:l6}@keyframes l6{0%,48.89%{opacity:0}49.49%,97%{opacity:1}100%{opacity:0}}.l7{animation-name:l7}@keyframes l7{0%,55.56%{opacity:0}56.16%,97%{opacity:1}100%{opacity:0}}.l8{animation-name:l8}@keyframes l8{0%,59.44%{opacity:0}60.04%,97%{opacity:1}100%{opacity:0}}.l9{animation-name:l9}@keyframes l9{0%,62.22%{opacity:0}62.82%,97%{opacity:1}100%{opacity:0}}.l10{animation-name:l10}@keyframes l10{0%,70.0%{opacity:0}70.60%,97%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a{animation:none}.ball,.cover{opacity:0}}
+</style>
+<defs><clipPath id="c"><rect x="61.2" y="60" width="579.6" height="36"/></clipPath></defs>
+<rect width="1000" height="489" rx="10" fill="#0F2F58"/>
+<path d="M0 10a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V42H0Z" fill="#1B4E8C"/>
+<text x="36" y="28" fill="#FFFFFF" style="font-size:18px">PowerShell</text>
+<text x="36" y="86" fill="#B9CBE3">&gt;</text>
+<g clip-path="url(#c)"><text x="61.2" y="86" fill="#FFFFFF" textLength="579.6">python pingpong.py &quot;Crée salut.py et son test&quot;</text><rect x="61.2" y="60" width="579.6" height="36" class="a type cover" fill="#0F2F58"/></g>
+<circle class="a ball" cx="71.2" cy="79" r="8" fill="#FFB52E"/>
+<text class="a l0" x="36.0" y="127" fill="#FF9A3D" textLength="642.6">Tour 0 · Claude (chef) réfléchit et écrit le prompt</text>
+<text class="a l1" x="36.0" y="160" fill="#FF9A3D" textLength="819.0">Claude -&gt; ChatGPT : Crée salut.py avec une fonction salut(nom)...</text>
+<text class="a l2" x="36.0" y="193" fill="#2FE09A" textLength="504.0">Tour 1/8 · ChatGPT (exécutant) travaille</text>
+<text class="a l3" x="73.8" y="226" fill="#2FE09A" textLength="176.4">[add] salut.py</text>
+<text class="a l4" x="73.8" y="259" fill="#2FE09A" textLength="239.4">[add] test_salut.py</text>
+<text class="a l5" x="73.8" y="292" fill="#2FE09A" textLength="390.6">[shell] python -B test_salut.py</text>
+<text class="a l6" x="36.0" y="325" fill="#2FE09A" textLength="680.4">ChatGPT &gt; J&#x27;ai terminé : 2 fichiers créés, test réussi</text>
+<text class="a l7" x="36.0" y="358" fill="#FF9A3D" textLength="378.0">Tour 1 · Claude (chef) vérifie</text>
+<text class="a l8" x="73.8" y="391" fill="#FF9A3D" textLength="189.0">[Read] salut.py</text>
+<text class="a l9" x="73.8" y="424" fill="#FF9A3D" textLength="252.0">[Read] test_salut.py</text>
+<text class="a l10" x="36.0" y="457" fill="#7FDBFF" textLength="730.8">TERMINÉ en 1 tour(s) — Claude considère que tout est fait.</text>
+</svg>
